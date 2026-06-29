@@ -12,4 +12,4 @@ export FOX_BUILD_TYPE="Beta"
 export FOX_REMOVE_BASH=1
 export OF_MAINTAINER=nanerbs25
 export OF_STATUS_INDENT_LEFT=48
-export FOX_REMOVE_AAPT-1
+export FOX_REMOVE_AAPT=1
